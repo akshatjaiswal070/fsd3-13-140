@@ -3,7 +3,9 @@ import http from "http";
 
 const server = http.createServer((req, res) => {
 
-    if (req.url === "/") {
+    if (req.url == "/") {
+
+        res.setHeader("content-type", "text/html");
 
         res.write(`
             <a href="/bottle">Bottle</a>
@@ -12,36 +14,36 @@ const server = http.createServer((req, res) => {
         `);
 
         res.end();
+    }
 
-    } 
-    else if (req.url === "/bottle") {
+    else if (req.url == "/bottle") {
 
-        res.setHeader("Content-Type", "text/html");
+        res.setHeader("content-type", "text/html");
 
-        const stream = createReadStream("bottle.html", {
+        const stream = createReadStream("water.html", {
             encoding: "utf-8"
         });
 
         stream.pipe(res);
+    }
 
-    } 
-    else if (req.url === "/pot") {
+    else if (req.url == "/pot") {
 
-        res.setHeader("Content-Type", "text/html");
+        res.setHeader("content-type", "text/html");
 
         const stream = createReadStream("pot.html", {
             encoding: "utf-8"
         });
 
         stream.pipe(res);
+    }
 
-    } 
     else {
 
         res.statusCode = 404;
-        res.end("Page not found");
-
+        res.end("Page Not Found");
     }
+
 });
 
 server.listen(3000, () => {

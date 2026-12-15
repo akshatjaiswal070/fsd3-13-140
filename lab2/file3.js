@@ -1,19 +1,32 @@
-import{EventEmitter} from "node:events";
-const task = new EventEmitter ();
+// const writedata =(frame , contents) => {
 
-const sayHi = (name) =>{
-    console.log(`Logged By ${name}`);
-};
-const starts = ()=> {
-    cosole.log("System started");
+// };
+// const readdata = (frame) => {
+// };
+// await writedata("happy.txt", "i am very happy");
+// await readdata("happy.txt");
+import { appendFile, readFile, writeFile, unlink } from "fs/promises";
+
+const writeData = async (fname, contents) => {
+    await writeFile(fname, contents);
+    console.log("File written");
 };
 
-task.on("greet",sayHi);//Event and Method binding
-task.on("greet",(name)=>{
-    console.log(`${name} starts shopping`);
-});
-task.on("greet",(name)=>{
-    console.log(`${name} logged out`);
-});
-task.emit("greet","Ajay");//Announcement
-task.emit("greet","Anil Pandey");
+const readData = async (fname) => {
+    const data = await readFile(fname, "utf-8");
+    console.log("File contents");
+    console.log(data);
+};
+const appenddata = async(fname, contents) => {
+    await appendFile(fname, "\n" +contents);
+};
+const deletefile=async(fname)=>{
+    await fs.unlink(fname);
+    console.log('$(fname) deleted');
+}
+
+// await writeData("happy.txt", "I am very happy");
+// await readData("happy.txt");
+// await appenddata("happy.txt","fsd is interesting");
+// await readData("happy.txt");
+await deletefile("happy.txt");

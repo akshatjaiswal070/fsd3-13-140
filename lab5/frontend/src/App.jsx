@@ -1,4 +1,12 @@
- export default function 
- App(){
-  return<h1>hello react</h1>
- }
+import Booklist from "./component/Booklist";
+
+function App() {
+  return (
+    <>
+      <h2>List of Books</h2>
+      <Booklist />
+    </>
+  );
+}
+
+export default App;

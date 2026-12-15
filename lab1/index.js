@@ -1,2 +1,2 @@
-console.log("Hello Node JS");
-comsole.log("Node Js as Backend");
+console.log("Hello Node JS ");
+console.log("node js as backend  ");
