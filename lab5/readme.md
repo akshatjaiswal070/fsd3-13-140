@@ -23,3 +23,6 @@ when js function return directly html contains, called components
 2. it must return html 
 3. must be closed at the calling time
 5. it can be used anywhere and anytimes
+## tailwind kese add akre 
+uske website se all things
+//https://tailwindcss.com/docs/installation/using-vite

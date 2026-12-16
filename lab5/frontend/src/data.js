@@ -1,5 +1,12 @@
 export const books = [
   {
+    id: 101,
+    name: "Clean Code: A Handbook of Agile Software Craftsmanship",
+    price: 299.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"
+  },
+  {
     id: 1,
     name: "Clean Code: A Handbook of Agile Software Craftsmanship",
     price: 39.99,
